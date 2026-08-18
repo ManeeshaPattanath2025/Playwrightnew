@@ -9,6 +9,7 @@
     "show-report": "npx playwright show-report"
   },
   "devDependencies": {
-    "@playwright/test": "^1.40.0"
+    "@playwright/test": "^1.61.1",
+    "allure-playwright": "^3.10.2"
   }
 }
