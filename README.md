@@ -1,25 +1,37 @@
 # PlaywrightNew
 
-Simple Playwright learning repository. It contains basic example scripts under `Chapter_01_Basics` and a sample Playwright test in `tests/`.
+A collection of beginner-friendly examples and exercises for JavaScript, TypeScript, Java, and Playwright. The chapter folders contain standalone learning snippets, while `tests/` contains Playwright end-to-end tests.
 
-Quick start
+## Getting started
 
-1. Install dependencies:
+Install the Node.js dependencies and Playwright browsers:
+
 ```bash
 npm install
 npx playwright install
 ```
 
-2. Run tests:
+Run the Playwright tests:
+
 ```bash
 npm test
 ```
 
-Files
-- `Chapter_01_Basics/` — example JS snippets (learning material).
-- `tests/` — Playwright test examples.
+The `Playwrightbasics/` folder contains its own Playwright installation and tests. The root test runner currently reports a duplicate-runner conflict while collecting those tests.
 
-CI
-- A GitHub Actions workflow is included at `.github/workflows/playwright.yml` to run Playwright tests on push and PR.
-# Playwrightnew
-Playwrightnew
+Additional npm scripts:
+
+```bash
+npm run test:headed
+npm run show-report
+```
+
+## Repository contents
+
+- `Chapter_01_Basics/` through `chapter_15_2D_Array/` - JavaScript, Java, and programming fundamentals.
+- `Chapter_17_Promises/` and `Chapter_18_Async_Await/` - asynchronous JavaScript examples.
+- `Chapter_20_Typescript_basics/`, `Chapter_26_Typescript/`, and `Chapter_27_Typescript_Interface/` - TypeScript fundamentals and interfaces.
+- `Chapter_26_Typescript/198_TS_Part3.ts` - function annotations, including `void`, return values, `never`, and an infinite loop example.
+- `Playwrightbasics/` - Playwright practice examples.
+- `tests/` - top-level Playwright test specifications.
+- `.github/workflows/playwright.yml` - runs Playwright tests on pushes and pull requests to `main`.
